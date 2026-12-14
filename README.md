@@ -2,42 +2,43 @@
 
 ## 📌 Project Overview
 
-This project focuses on analyzing marketing campaign performance using CSV, SQL, and Microsoft Power BI. The objective is to evaluate advertising effectiveness, track campaign performance, and generate meaningful business insights through an interactive dashboard.
+This project focuses on analyzing marketing campaign performance using CSV, Microsoft SQL Server, and Microsoft Power BI.
 
-The dashboard provides a comprehensive view of advertising spend, revenue, conversions, impressions, clicks, and marketing channel performance.
+The objective is to understand advertising performance, monitor campaign metrics, and generate meaningful business insights through an interactive dashboard.
+
+The dashboard provides insights into advertising spend, revenue, conversions, impressions, clicks, and marketing channel performance.
 
 ## 🎯 Project Objectives
 
 - Analyze marketing campaign performance.
-- Track advertising spend and revenue trends.
-- Evaluate conversion performance over time.
-- Compare marketing channel performance.
-- Monitor key marketing performance indicators (KPIs).
+- Track advertising spend and revenue over time.
+- Monitor conversion performance.
+- Evaluate marketing channel performance.
+- Analyze impressions and clicks.
+- Track key marketing performance indicators (KPIs).
 - Support data-driven marketing decisions.
 
 ## 🛠️ Tools & Technologies
 
-- **CSV:** Source dataset.
-- **SQL:** Data querying and analysis.
-- **Microsoft Power BI:** Dashboard development and data visualization.
-- **Power Query:** Data transformation and preparation.
-- **DAX:** KPI calculations and measures.
+- **CSV:** Source marketing campaign dataset.
+- **Microsoft SQL Server:** Database creation and data storage.
+- **Microsoft Power BI:** Database connectivity, dashboard development, and data visualization.
 
 ## 🔄 Project Workflow
 
 ### 1. CSV Dataset
-- Used a CSV dataset containing marketing campaign information.
-- Imported the dataset for further analysis.
+- Used a CSV file as the source of marketing campaign data.
+- Prepared the dataset for database storage.
 
-### 2. SQL Analysis
-- Used SQL queries to analyze marketing campaign data.
-- Worked with campaign performance metrics.
-- Prepared data for visualization and reporting.
+### 2. Microsoft SQL Server
+- Created a database in Microsoft SQL Server.
+- Imported and stored the marketing campaign dataset.
+- Used SQL Server as the data source for Power BI.
 
-### 3. Power BI Dashboard
-- Connected the prepared data to Power BI.
+### 3. Microsoft Power BI
+- Connected Microsoft Power BI to the SQL Server database.
 - Developed an interactive marketing campaign dashboard.
-- Created visualizations and KPI cards to monitor campaign performance.
+- Created KPI cards and visualizations to analyze campaign performance.
 
 ## 📊 Dashboard Preview
 
@@ -58,9 +59,9 @@ The dashboard provides a comprehensive view of advertising spend, revenue, conve
 
 - **Spend vs Conversion Over Time:** Tracks advertising expenditure and conversions over time.
 - **Spend and Revenue by Date:** Compares advertising spend with revenue.
-- **Spend by Marketing Channel:** Shows the distribution of marketing expenditure across channels.
+- **Spend by Marketing Channel:** Displays spending distribution across marketing channels.
 - **Impressions and Clicks:** Analyzes campaign reach and engagement.
-- **Category Filters:** Interactive filters for:
+- **Interactive Category Filters:**
   - Beverages
   - Groceries
   - Household
@@ -69,29 +70,32 @@ The dashboard provides a comprehensive view of advertising spend, revenue, conve
 
 ## 💡 Key Insights
 
-The dashboard helps analyze:
+The dashboard helps evaluate:
 
-- Advertising spend trends over time.
-- Conversion performance across different periods.
+- Advertising expenditure trends.
+- Conversion performance over time.
 - Marketing channel spending distribution.
-- Impressions and click performance.
-- Overall campaign effectiveness through KPIs.
+- Campaign impressions and click performance.
+- Overall marketing campaign effectiveness.
 
 ## 📁 Project Files
 
-| File | Description |
+| File Name | Description |
 |---|---|
 | Marketing Campaign Analysis Dashboard.pbix | Power BI dashboard |
 | Marketing_Campaign_DataSet.csv | Marketing campaign dataset |
 | Marketing_Campaign_Analysis_Background.png | Dashboard background image |
-| Screenshot 2026-12-14 170335.png | Dashboard preview image |
+| Screenshot 2026-12-14 170335.png | Dashboard preview |
 
 ## 🚀 How to Use
 
 1. Clone or download this repository.
 2. Download the Power BI `.pbix` file.
-3. Open the file using Microsoft Power BI Desktop.
-4. Explore the dashboard and interactive category filters.
+3. Open it using Microsoft Power BI Desktop.
+4. Configure your own SQL Server connection if prompted.
+5. Explore the dashboard and interactive category filters.
+
+**Note:** The SQL Server database itself is not included in this repository. You may need to recreate the database and update the connection settings to refresh the data.
 
 ## 👨‍💻 Author
 
@@ -99,4 +103,6 @@ The dashboard helps analyze:
 
 **Project:** Marketing Campaign Analysis Dashboard
 
-**GitHub:** [Your GitHub Profile URL]
+**GitHub:** [rajkumar-da](https://github.com/rajkumar-da)
+
+**Project Repository:** [Marketing Campaign Analysis Dashboard](https://github.com/rajkumar-da/Marketing-Campaign-Analysis-Dashboard)
